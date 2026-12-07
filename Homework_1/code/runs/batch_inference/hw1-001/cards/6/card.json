@@ -1,0 +1,32 @@
+{
+  "project": {
+    "id": "6",
+    "title": "Intrusion Detection (CIC-IDS2017)",
+    "audience": "recruiter",
+    "topic": "Cybersecurity and MLOps",
+    "description": "Multi-class network intrusion detector built with XGBoost on the CIC-IDS2017 dataset (2.8 million labeled flows), served with FastAPI and deployed on GCP with MLflow, Prefect, Terraform and drift monitoring.",
+    "narration": "Every second, networks carry countless connections, and a few of them are attacks. This project trains an XGBoost model on the CIC-IDS2017 dataset, with millions of labeled network flows, to recognize different kinds of attacks among normal traffic, from denial of service to port scans and web attacks. Then it goes further: the model is served through an API, deployed on Google Cloud, monitored for drift, and retrained when the data changes.",
+    "image_prompt": "a network of connected glowing nodes protected by a central shield, one or two nodes at the edge glowing red as warnings",
+    "mood": "future",
+    "music_prompt": "tense yet controlled cyber-ambient electronic, steady pulsing bassline, crisp digital percussion, filtered synth sweeps, occasional sharp glitch alerts, guarded and vigilant mood that resolves into calm, futuristic security-system atmosphere, instrumental",
+    "motion": "Slow camera drift, small lights travel along the connections between nodes, the shield glows calmly and the red nodes blink slowly.",
+    "url": "https://github.com/aletbm/Intrusion_Detection_E2E_MLPipeline"
+  },
+  "palette": {
+    "name": "cyan",
+    "bg": "#070b16",
+    "accent": "#22d3ee",
+    "ink": "#e6f1ff",
+    "muted": "#9db4d0",
+    "image_colors": "glowing neon cyan and violet accents on a deep dark navy background"
+  },
+  "title": "Intrusion Detection (CIC-IDS2017)",
+  "audience": "recruiter",
+  "topic": "Cybersecurity and MLOps",
+  "description": "Multi-class network intrusion detector built with XGBoost on the CIC-IDS2017 dataset (2.8 million labeled flows), served with FastAPI and deployed on GCP with MLflow, Prefect, Terraform and drift monitoring.",
+  "narration": "Every second, networks carry countless connections, and a few of them are attacks. This project trains an XGBoost model on the CIC-IDS2017 dataset, with millions of labeled network flows, to recognize different kinds of attacks among normal traffic, from denial of service to port scans and web attacks. Then it goes further: the model is served through an API, deployed on Google Cloud, monitored for drift, and retrained when the data changes.",
+  "image_prompt": "a network of connected glowing nodes protected by a central shield, one or two nodes at the edge glowing red as warnings",
+  "mood": "future",
+  "music_prompt": "tense yet controlled cyber-ambient electronic, steady pulsing bassline, crisp digital percussion, filtered synth sweeps, occasional sharp glitch alerts, guarded and vigilant mood that resolves into calm, futuristic security-system atmosphere, instrumental",
+  "motion": "Slow camera drift, small lights travel along the connections between nodes, the shield glows calmly and the red nodes blink slowly."
+}

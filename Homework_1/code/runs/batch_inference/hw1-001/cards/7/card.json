@@ -1,0 +1,32 @@
+{
+  "project": {
+    "id": "7",
+    "title": "Estimation of Obesity Levels",
+    "audience": "recruiter",
+    "topic": "Tabular ML and MLOps",
+    "description": "MLOps extension of a multi-class model that predicts one of seven obesity levels from eating habits and lifestyle (2,111 samples), using CatBoost, MLflow, Prefect, FastAPI, Terraform on GCP and Evidently.",
+    "narration": "Can everyday habits say something about weight-related health? This project uses a dataset of just over two thousand records, with information about eating habits and lifestyle, to predict one of seven obesity levels. The model is built with CatBoost and wrapped in a complete MLOps pipeline: experiments are tracked, the service is deployed on Google Cloud with Terraform, and its behavior is monitored over time. It is a learning project, not medical advice.",
+    "image_prompt": "colorful vegetables and fruits arranged around a simple glowing balance scale",
+    "mood": "cozy",
+    "music_prompt": "cozy lo-fi electronic, warm vinyl-like texture, soft mellow keys, round gentle bass, light organic percussion, a few clean futuristic synth touches, relaxed everyday-life feeling, calm and friendly, instrumental",
+    "motion": "Slow camera drift, the glowing balance scale rocks softly and settles, while the fruits and vegetables float very slightly and faint particles drift in the dark.",
+    "url": "https://github.com/aletbm/Estimation_Obesity_Levels_E2E_MLPipeline"
+  },
+  "palette": {
+    "name": "magenta",
+    "bg": "#12071a",
+    "accent": "#e879f9",
+    "ink": "#fbeaff",
+    "muted": "#c4a1d1",
+    "image_colors": "glowing neon magenta and pink accents on a deep dark purple background"
+  },
+  "title": "Estimation of Obesity Levels",
+  "audience": "recruiter",
+  "topic": "Tabular ML and MLOps",
+  "description": "MLOps extension of a multi-class model that predicts one of seven obesity levels from eating habits and lifestyle (2,111 samples), using CatBoost, MLflow, Prefect, FastAPI, Terraform on GCP and Evidently.",
+  "narration": "Can everyday habits say something about weight-related health? This project uses a dataset of just over two thousand records, with information about eating habits and lifestyle, to predict one of seven obesity levels. The model is built with CatBoost and wrapped in a complete MLOps pipeline: experiments are tracked, the service is deployed on Google Cloud with Terraform, and its behavior is monitored over time. It is a learning project, not medical advice.",
+  "image_prompt": "colorful vegetables and fruits arranged around a simple glowing balance scale",
+  "mood": "cozy",
+  "music_prompt": "cozy lo-fi electronic, warm vinyl-like texture, soft mellow keys, round gentle bass, light organic percussion, a few clean futuristic synth touches, relaxed everyday-life feeling, calm and friendly, instrumental",
+  "motion": "Slow camera drift, the glowing balance scale rocks softly and settles, while the fruits and vegetables float very slightly and faint particles drift in the dark."
+}

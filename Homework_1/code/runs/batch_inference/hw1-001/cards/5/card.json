@@ -1,0 +1,32 @@
+{
+  "project": {
+    "id": "5",
+    "title": "Hazardous Asteroid Classification",
+    "audience": "general",
+    "topic": "Data analysis and classification",
+    "description": "Exploratory analysis and classification of potentially hazardous asteroids using about one million NASA JPL records, with orbit visualizations in Poliastro and a Streamlit app.",
+    "narration": "Not every asteroid near Earth is a threat. This project explores about one million asteroids from NASA's Jet Propulsion Laboratory, looking for patterns that separate potentially hazardous objects from harmless ones. After cleaning the data and studying orbits, the analysis points to a clear idea: what matters most is not how big an asteroid is, but whether its orbit can cross Earth's. The results come to life in orbit visualizations and an interactive app.",
+    "image_prompt": "a small blue planet with a glowing orbit ring and a rocky asteroid following a dotted path of light toward it",
+    "mood": "magical",
+    "music_prompt": "magical space ambient, sparkling bell tones, slow cosmic pads, soft arpeggio tracing a long orbit, deep distant rumbles of passing rocks, wide reverb, wonder and quiet tension, futuristic and serene, instrumental",
+    "motion": "Slow camera drift, the asteroid travels along its dotted path of light toward the planet while the orbit ring glows with a gentle pulse.",
+    "url": "https://github.com/aletbm/Hazardous_Asteroid_Classification"
+  },
+  "palette": {
+    "name": "emerald",
+    "bg": "#06140e",
+    "accent": "#34d399",
+    "ink": "#e6fff3",
+    "muted": "#9fc9b5",
+    "image_colors": "glowing emerald green and lime accents on a deep dark forest green background"
+  },
+  "title": "Hazardous Asteroid Classification",
+  "audience": "general",
+  "topic": "Data analysis and classification",
+  "description": "Exploratory analysis and classification of potentially hazardous asteroids using about one million NASA JPL records, with orbit visualizations in Poliastro and a Streamlit app.",
+  "narration": "Not every asteroid near Earth is a threat. This project explores about one million asteroids from NASA's Jet Propulsion Laboratory, looking for patterns that separate potentially hazardous objects from harmless ones. After cleaning the data and studying orbits, the analysis points to a clear idea: what matters most is not how big an asteroid is, but whether its orbit can cross Earth's. The results come to life in orbit visualizations and an interactive app.",
+  "image_prompt": "a small blue planet with a glowing orbit ring and a rocky asteroid following a dotted path of light toward it",
+  "mood": "magical",
+  "music_prompt": "magical space ambient, sparkling bell tones, slow cosmic pads, soft arpeggio tracing a long orbit, deep distant rumbles of passing rocks, wide reverb, wonder and quiet tension, futuristic and serene, instrumental",
+  "motion": "Slow camera drift, the asteroid travels along its dotted path of light toward the planet while the orbit ring glows with a gentle pulse."
+}

@@ -1,0 +1,32 @@
+{
+  "project": {
+    "id": "2",
+    "title": "SkyPulse Streaming Pipeline",
+    "audience": "recruiter",
+    "topic": "Real-time streaming data engineering",
+    "description": "Real-time pipeline that streams flights, weather and earthquakes through Redpanda, aggregates them with Flink or Quix Streams, models them with Bruin, and scores geographic risk on a live dashboard.",
+    "narration": "Flights, weather and earthquakes, all streaming at their own pace. SkyPulse brings these live sources together through Redpanda, processes them in real time, and turns them into one clear signal: a risk score for every region of the globe. Everything is displayed on a live map and dashboard that updates as new events arrive. It is a complete real-time data engineering pipeline, built from the first event to the final chart.",
+    "image_prompt": "a glowing globe seen from space with thin light trails of flight paths arcing over it and small pulsing rings marking seismic activity",
+    "mood": "adventurous",
+    "music_prompt": "adventurous cinematic electronic, wide spacey pads, steady pulsing synth sequence like data streaming, soft radar-like pings, rumbling low tones for seismic activity, sweeping risers, sense of flying over the globe at night, hopeful and futuristic, instrumental",
+    "motion": "Slow camera drift around the glowing globe, small lights travel along the thin flight paths and the rings marking seismic activity pulse softly.",
+    "url": "https://github.com/aletbm/SkyPulse-Streaming-Pipeline"
+  },
+  "palette": {
+    "name": "crimson",
+    "bg": "#14060a",
+    "accent": "#f43f5e",
+    "ink": "#ffe9ee",
+    "muted": "#d19aa6",
+    "image_colors": "glowing red and rose accents on a deep dark maroon background"
+  },
+  "title": "SkyPulse Streaming Pipeline",
+  "audience": "recruiter",
+  "topic": "Real-time streaming data engineering",
+  "description": "Real-time pipeline that streams flights, weather and earthquakes through Redpanda, aggregates them with Flink or Quix Streams, models them with Bruin, and scores geographic risk on a live dashboard.",
+  "narration": "Flights, weather and earthquakes, all streaming at their own pace. SkyPulse brings these live sources together through Redpanda, processes them in real time, and turns them into one clear signal: a risk score for every region of the globe. Everything is displayed on a live map and dashboard that updates as new events arrive. It is a complete real-time data engineering pipeline, built from the first event to the final chart.",
+  "image_prompt": "a glowing globe seen from space with thin light trails of flight paths arcing over it and small pulsing rings marking seismic activity",
+  "mood": "adventurous",
+  "music_prompt": "adventurous cinematic electronic, wide spacey pads, steady pulsing synth sequence like data streaming, soft radar-like pings, rumbling low tones for seismic activity, sweeping risers, sense of flying over the globe at night, hopeful and futuristic, instrumental",
+  "motion": "Slow camera drift around the glowing globe, small lights travel along the thin flight paths and the rings marking seismic activity pulse softly."
+}

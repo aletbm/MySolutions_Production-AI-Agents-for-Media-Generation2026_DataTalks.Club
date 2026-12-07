@@ -1,0 +1,32 @@
+{
+  "project": {
+    "id": "0",
+    "title": "Blood Cell Cancer Prediction",
+    "audience": "general",
+    "topic": "Medical imaging with deep learning",
+    "description": "Deep learning models that classify and segment blood cell images to tell benign cells from the three malignant subtypes of acute lymphoblastic leukemia, deployed as a Streamlit app and on Kubernetes.",
+    "narration": "Leukemia begins when blood cells grow out of control. Doctors study blood smear images under a microscope to tell healthy cells from malignant ones, and it is slow, careful work. This project teaches a deep learning model to look at those images, outline each cell, and separate benign cells from the malignant subtypes of acute lymphoblastic leukemia. It is a learning and research project, deployed as a simple app, and it is not a diagnostic tool.",
+    "image_prompt": "round blood cells floating in a dark void, one larger purple cell glowing at the center with a luminous outline among smaller red and pink cells",
+    "mood": "calm",
+    "music_prompt": "calm ambient electronic, soft pulsing sub-bass like a slow heartbeat, glassy synth pads, delicate granular textures evoking floating cells under a microscope, a single bright bell-like note standing out from the texture, clean futuristic laboratory atmosphere, hypnotic, minimal, instrumental",
+    "motion": "Slow gentle camera push-in toward the glowing purple cell, the surrounding cells drift softly and the glowing outline pulses with a faint light.",
+    "url": "https://github.com/aletbm/Blood_Cell_Cancer_Prediction"
+  },
+  "palette": {
+    "name": "teal",
+    "bg": "#04141a",
+    "accent": "#2dd4bf",
+    "ink": "#e6fffb",
+    "muted": "#9ccbc4",
+    "image_colors": "glowing teal and turquoise accents on a deep dark petrol blue background"
+  },
+  "title": "Blood Cell Cancer Prediction",
+  "audience": "general",
+  "topic": "Medical imaging with deep learning",
+  "description": "Deep learning models that classify and segment blood cell images to tell benign cells from the three malignant subtypes of acute lymphoblastic leukemia, deployed as a Streamlit app and on Kubernetes.",
+  "narration": "Leukemia begins when blood cells grow out of control. Doctors study blood smear images under a microscope to tell healthy cells from malignant ones, and it is slow, careful work. This project teaches a deep learning model to look at those images, outline each cell, and separate benign cells from the malignant subtypes of acute lymphoblastic leukemia. It is a learning and research project, deployed as a simple app, and it is not a diagnostic tool.",
+  "image_prompt": "round blood cells floating in a dark void, one larger purple cell glowing at the center with a luminous outline among smaller red and pink cells",
+  "mood": "calm",
+  "music_prompt": "calm ambient electronic, soft pulsing sub-bass like a slow heartbeat, glassy synth pads, delicate granular textures evoking floating cells under a microscope, a single bright bell-like note standing out from the texture, clean futuristic laboratory atmosphere, hypnotic, minimal, instrumental",
+  "motion": "Slow gentle camera push-in toward the glowing purple cell, the surrounding cells drift softly and the glowing outline pulses with a faint light."
+}

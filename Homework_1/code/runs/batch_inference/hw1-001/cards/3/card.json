@@ -1,0 +1,32 @@
+{
+  "project": {
+    "id": "3",
+    "title": "RAG Research Assistant",
+    "audience": "recruiter",
+    "topic": "Retrieval-augmented generation",
+    "description": "RAG system over more than 120,000 arXiv paper chunks using Qdrant, FastEmbed and Gemini, orchestrated with Prefect and served through Streamlit, with a feedback loop monitored in Grafana.",
+    "narration": "Too many papers, too little time. This research assistant searches more than one hundred twenty thousand chunks of arXiv papers, finds the passages most relevant to your question, and asks Gemini to summarize them in plain language. Behind the scenes, Qdrant stores the knowledge, Prefect keeps the pipeline running, and a feedback loop monitored in Grafana helps the system improve over time. It brings retrieval-augmented generation from a notebook idea to a working application.",
+    "image_prompt": "a tall stack of glowing documents with luminous threads connecting a few of them to a small floating lightbulb",
+    "mood": "dreamy",
+    "music_prompt": "dreamy ambient electronica, shimmering airy pads, soft piano-like pluck melody, gentle arpeggios that weave and connect like threads of light, subtle digital textures, curious and contemplative, slow-evolving, clean high-tech atmosphere, instrumental",
+    "motion": "Slow camera rise along the stack of documents, light travels along the glowing threads toward the floating lightbulb, which glows with a gentle pulse.",
+    "url": "https://github.com/aletbm/RAG_Research_Assistant"
+  },
+  "palette": {
+    "name": "amber",
+    "bg": "#160a06",
+    "accent": "#fb923c",
+    "ink": "#fff1e6",
+    "muted": "#d1ab94",
+    "image_colors": "glowing orange and amber accents on a deep dark brown-black background"
+  },
+  "title": "RAG Research Assistant",
+  "audience": "recruiter",
+  "topic": "Retrieval-augmented generation",
+  "description": "RAG system over more than 120,000 arXiv paper chunks using Qdrant, FastEmbed and Gemini, orchestrated with Prefect and served through Streamlit, with a feedback loop monitored in Grafana.",
+  "narration": "Too many papers, too little time. This research assistant searches more than one hundred twenty thousand chunks of arXiv papers, finds the passages most relevant to your question, and asks Gemini to summarize them in plain language. Behind the scenes, Qdrant stores the knowledge, Prefect keeps the pipeline running, and a feedback loop monitored in Grafana helps the system improve over time. It brings retrieval-augmented generation from a notebook idea to a working application.",
+  "image_prompt": "a tall stack of glowing documents with luminous threads connecting a few of them to a small floating lightbulb",
+  "mood": "dreamy",
+  "music_prompt": "dreamy ambient electronica, shimmering airy pads, soft piano-like pluck melody, gentle arpeggios that weave and connect like threads of light, subtle digital textures, curious and contemplative, slow-evolving, clean high-tech atmosphere, instrumental",
+  "motion": "Slow camera rise along the stack of documents, light travels along the glowing threads toward the floating lightbulb, which glows with a gentle pulse."
+}

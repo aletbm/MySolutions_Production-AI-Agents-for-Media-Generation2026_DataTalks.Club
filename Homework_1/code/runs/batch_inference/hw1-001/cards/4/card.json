@@ -1,0 +1,32 @@
+{
+  "project": {
+    "id": "4",
+    "title": "Cardiovascular Diseases Prediction",
+    "audience": "recruiter",
+    "topic": "End-to-end MLOps",
+    "description": "Binary classifier that predicts cardiovascular risk from clinical features, with a full MLOps pipeline: MLflow tracking, Prefect orchestration, FastAPI on Cloud Run, Terraform, Evidently drift monitoring with automatic retraining, and GitHub Actions CI/CD.",
+    "narration": "Heart disease is the leading cause of death worldwide, and spotting risk early can change outcomes. This project predicts whether a patient is at risk of cardiovascular disease from clinical features such as age, cholesterol and blood pressure. But the model is only the beginning. Every run is tracked with MLflow, the model is served through an API on Cloud Run, monitored for data drift, and retrained automatically. It is a learning project, not medical advice.",
+    "image_prompt": "a glowing coral-red heart crossed by a flowing heartbeat line of light",
+    "mood": "warm",
+    "music_prompt": "warm downtempo electronic, soft rhythmic heartbeat kick, rounded analog bass, gentle electric piano chords, delicate sparse bleeps, tender and human yet futuristic, calm bioengineering mood, instrumental",
+    "motion": "Slow camera drift toward the heart, the heartbeat line of light glides across it and the heart swells slightly in a slow pulse, with faint particles floating in the dark.",
+    "url": "https://github.com/aletbm/Cardiovascular-Diseases-Prediction_E2E_MLPipeline"
+  },
+  "palette": {
+    "name": "indigo",
+    "bg": "#080a1f",
+    "accent": "#818cf8",
+    "ink": "#eceeff",
+    "muted": "#a5abd6",
+    "image_colors": "glowing electric indigo and blue accents on a deep dark indigo background"
+  },
+  "title": "Cardiovascular Diseases Prediction",
+  "audience": "recruiter",
+  "topic": "End-to-end MLOps",
+  "description": "Binary classifier that predicts cardiovascular risk from clinical features, with a full MLOps pipeline: MLflow tracking, Prefect orchestration, FastAPI on Cloud Run, Terraform, Evidently drift monitoring with automatic retraining, and GitHub Actions CI/CD.",
+  "narration": "Heart disease is the leading cause of death worldwide, and spotting risk early can change outcomes. This project predicts whether a patient is at risk of cardiovascular disease from clinical features such as age, cholesterol and blood pressure. But the model is only the beginning. Every run is tracked with MLflow, the model is served through an API on Cloud Run, monitored for data drift, and retrained automatically. It is a learning project, not medical advice.",
+  "image_prompt": "a glowing coral-red heart crossed by a flowing heartbeat line of light",
+  "mood": "warm",
+  "music_prompt": "warm downtempo electronic, soft rhythmic heartbeat kick, rounded analog bass, gentle electric piano chords, delicate sparse bleeps, tender and human yet futuristic, calm bioengineering mood, instrumental",
+  "motion": "Slow camera drift toward the heart, the heartbeat line of light glides across it and the heart swells slightly in a slow pulse, with faint particles floating in the dark."
+}

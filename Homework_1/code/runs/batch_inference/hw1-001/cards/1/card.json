@@ -1,0 +1,32 @@
+{
+  "project": {
+    "id": "1",
+    "title": "CryptoVibes",
+    "audience": "recruiter",
+    "topic": "Batch data engineering",
+    "description": "End-to-end batch pipeline that ingests crypto prices and the Fear & Greed Index, transforms them in BigQuery with Terraform and Bruin, and serves a Streamlit dashboard.",
+    "narration": "Does the crypto market really follow fear and greed? CryptoVibes puts that question to the test. Every day it collects coin prices and the Fear and Greed Index from public sources, then transforms it in BigQuery with Bruin, on infrastructure built with Terraform. The result is a live dashboard that shows which coins move with the crowd, and which ones go against it. It is a complete batch data pipeline, from raw data to insight.",
+    "image_prompt": "golden coins floating above a flowing wave-shaped chart made of light, the left half glowing warm orange for greed and the right half glowing cool blue for fear",
+    "mood": "playful",
+    "music_prompt": "playful futuristic electronica, bouncy plucky synth arpeggios, light glitchy percussion, warm bubbly bass, a bright major-key section for greed answered by a cool airy minor section for fear, upbeat but relaxed, digital finance vibe, instrumental",
+    "motion": "Coins float and rotate slowly above the wave of light, the wave ripples gently from left to right, and the orange and blue glow shift softly across the scene.",
+    "url": "https://github.com/aletbm/CryptoVibes"
+  },
+  "palette": {
+    "name": "gold",
+    "bg": "#14110a",
+    "accent": "#facc15",
+    "ink": "#fffbe6",
+    "muted": "#cfc79a",
+    "image_colors": "glowing golden yellow accents on a deep dark charcoal background"
+  },
+  "title": "CryptoVibes",
+  "audience": "recruiter",
+  "topic": "Batch data engineering",
+  "description": "End-to-end batch pipeline that ingests crypto prices and the Fear & Greed Index, transforms them in BigQuery with Terraform and Bruin, and serves a Streamlit dashboard.",
+  "narration": "Does the crypto market really follow fear and greed? CryptoVibes puts that question to the test. Every day it collects coin prices and the Fear and Greed Index from public sources, then transforms it in BigQuery with Bruin, on infrastructure built with Terraform. The result is a live dashboard that shows which coins move with the crowd, and which ones go against it. It is a complete batch data pipeline, from raw data to insight.",
+  "image_prompt": "golden coins floating above a flowing wave-shaped chart made of light, the left half glowing warm orange for greed and the right half glowing cool blue for fear",
+  "mood": "playful",
+  "music_prompt": "playful futuristic electronica, bouncy plucky synth arpeggios, light glitchy percussion, warm bubbly bass, a bright major-key section for greed answered by a cool airy minor section for fear, upbeat but relaxed, digital finance vibe, instrumental",
+  "motion": "Coins float and rotate slowly above the wave of light, the wave ripples gently from left to right, and the orange and blue glow shift softly across the scene."
+}

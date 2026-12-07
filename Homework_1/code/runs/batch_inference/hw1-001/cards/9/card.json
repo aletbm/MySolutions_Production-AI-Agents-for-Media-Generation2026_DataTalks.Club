@@ -1,0 +1,32 @@
+{
+  "project": {
+    "id": "9",
+    "title": "EquineLead",
+    "audience": "recruiter",
+    "topic": "Lead scoring and MLOps",
+    "description": "Commercial intelligence system for the equestrian e-commerce market: it scrapes and synthesizes browsing data, classifies visitors as Bronze, Silver or Gold leads with a cascade of models, recommends products with KNN, serves everything with FastAPI on Cloud Run, and monitors it with Evidently.",
+    "narration": "Which website visitor is really going to buy a horse? In the equestrian market, tickets are high and buyers are hard to spot among casual browsers. EquineLead watches how people browse, scores each visitor as a bronze, silver or gold lead without any form, and recommends products to keep them exploring. Behind it are scraping, a data pipeline, models served through an API on Cloud Run, and monitoring in production, from the first scrape to the final prediction.",
+    "image_prompt": "an elegant horse head silhouette surrounded by three glowing medallions in bronze, silver and gold",
+    "mood": "adventurous",
+    "music_prompt": "uplifting cinematic electronic with acoustic touches, steady rhythmic gallop-like percussion, warm plucked strings, confident rounded bass, three rising melodic steps like bronze, silver and gold, elegant and optimistic, modern business-tech atmosphere, instrumental",
+    "motion": "Slow camera drift, the three medallions glow in turn from bronze to silver to gold, and faint particles of light float around the horse.",
+    "url": "https://github.com/aletbm/EquineLead_Growth_Engine"
+  },
+  "palette": {
+    "name": "indigo",
+    "bg": "#080a1f",
+    "accent": "#818cf8",
+    "ink": "#eceeff",
+    "muted": "#a5abd6",
+    "image_colors": "glowing electric indigo and blue accents on a deep dark indigo background"
+  },
+  "title": "EquineLead",
+  "audience": "recruiter",
+  "topic": "Lead scoring and MLOps",
+  "description": "Commercial intelligence system for the equestrian e-commerce market: it scrapes and synthesizes browsing data, classifies visitors as Bronze, Silver or Gold leads with a cascade of models, recommends products with KNN, serves everything with FastAPI on Cloud Run, and monitors it with Evidently.",
+  "narration": "Which website visitor is really going to buy a horse? In the equestrian market, tickets are high and buyers are hard to spot among casual browsers. EquineLead watches how people browse, scores each visitor as a bronze, silver or gold lead without any form, and recommends products to keep them exploring. Behind it are scraping, a data pipeline, models served through an API on Cloud Run, and monitoring in production, from the first scrape to the final prediction.",
+  "image_prompt": "an elegant horse head silhouette surrounded by three glowing medallions in bronze, silver and gold",
+  "mood": "adventurous",
+  "music_prompt": "uplifting cinematic electronic with acoustic touches, steady rhythmic gallop-like percussion, warm plucked strings, confident rounded bass, three rising melodic steps like bronze, silver and gold, elegant and optimistic, modern business-tech atmosphere, instrumental",
+  "motion": "Slow camera drift, the three medallions glow in turn from bronze to silver to gold, and faint particles of light float around the horse."
+}

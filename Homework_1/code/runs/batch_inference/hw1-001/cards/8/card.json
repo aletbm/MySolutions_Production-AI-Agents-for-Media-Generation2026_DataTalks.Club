@@ -1,0 +1,32 @@
+{
+  "project": {
+    "id": "8",
+    "title": "NLP with Disaster Tweets",
+    "audience": "general",
+    "topic": "Natural language processing",
+    "description": "Text classifier that predicts whether a tweet is about a real disaster, trained on 10,000 hand-labeled tweets, deployed with Kubernetes and Kind and as a Streamlit app.",
+    "narration": "Imagine a tweet saying the sky is ablaze. Is it a wildfire, or just a beautiful sunset? Social media is full of figures of speech, and that makes real emergencies hard to spot. This project trains a text classifier on ten thousand hand-labeled tweets to tell real disaster reports from everyday language. The model is packaged and deployed with Kubernetes, and anyone can try it in an interactive Streamlit app.",
+    "image_prompt": "overlapping translucent speech bubbles in cool blue, one bubble glowing orange with a small flame shape",
+    "mood": "ambient",
+    "music_prompt": "calm ambient electronic, soft pad bed with gentle chat-like pluck notes appearing and fading like messages, one warmer glowing tone that slowly rises, clean futuristic texture, quiet and attentive, instrumental",
+    "motion": "Slow camera drift, the speech bubbles bob gently, and the orange bubble glows warmer as its small flame flickers softly.",
+    "url": "https://github.com/aletbm/NLP_with_Disaster_Tweets"
+  },
+  "palette": {
+    "name": "teal",
+    "bg": "#04141a",
+    "accent": "#2dd4bf",
+    "ink": "#e6fffb",
+    "muted": "#9ccbc4",
+    "image_colors": "glowing teal and turquoise accents on a deep dark petrol blue background"
+  },
+  "title": "NLP with Disaster Tweets",
+  "audience": "general",
+  "topic": "Natural language processing",
+  "description": "Text classifier that predicts whether a tweet is about a real disaster, trained on 10,000 hand-labeled tweets, deployed with Kubernetes and Kind and as a Streamlit app.",
+  "narration": "Imagine a tweet saying the sky is ablaze. Is it a wildfire, or just a beautiful sunset? Social media is full of figures of speech, and that makes real emergencies hard to spot. This project trains a text classifier on ten thousand hand-labeled tweets to tell real disaster reports from everyday language. The model is packaged and deployed with Kubernetes, and anyone can try it in an interactive Streamlit app.",
+  "image_prompt": "overlapping translucent speech bubbles in cool blue, one bubble glowing orange with a small flame shape",
+  "mood": "ambient",
+  "music_prompt": "calm ambient electronic, soft pad bed with gentle chat-like pluck notes appearing and fading like messages, one warmer glowing tone that slowly rises, clean futuristic texture, quiet and attentive, instrumental",
+  "motion": "Slow camera drift, the speech bubbles bob gently, and the orange bubble glows warmer as its small flame flickers softly."
+}
